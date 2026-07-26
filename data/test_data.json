@@ -1,0 +1,20 @@
+{
+    "name": "Test Agent Aienna",
+    "mobile_no": "0123456789",
+    "email": "aienna_test@gmail.com",
+    "password": "Test@12345",
+    "dob_year": 2000,
+    "dob_month": "Jan",
+    "dob_day": "1",
+    "agency_code": "DUMMY123",
+    "ren_code": "REN12345",
+    "business_card_path": "data/business_card.png",
+
+    "general_user_email": "aienna.zafirah@gmail.com",
+    "general_user_password": "Qwerty@123",
+    "search_keyword": "Kuala Lumpur",
+
+    "enquiry_name": "Test User",
+    "enquiry_phone": "+60123456789",
+    "enquiry_email": "testuser@example.com"
+}
